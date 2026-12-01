@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f2eadc">
+    <meta
+      name="description"
+      content="Kilka słów o rysowaniu — hobby, które pozwala zatrzymać chwilę i zobaczyć więcej."
+    >
+    <title>Rysuję, żeby zobaczyć więcej — moje hobby</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="wordmark" href="#poczatek" aria-label="Rysuję — strona główna">
+        <span class="wordmark__mark" aria-hidden="true">R.</span>
+        <span>małe studio<br>dużych wrażeń</span>
+      </a>
+      <a class="topbar__link" href="#galeria">Galeria mistrzów <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero" id="poczatek" aria-labelledby="hero-title">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="eyebrow__line"></span> moje hobby · od serca</p>
+          <h1 id="hero-title">Rysuję,<br>żeby zobaczyć <em>więcej.</em></h1>
+          <p class="hero__intro">
+            Ołówek, odrobina ciszy i świat, który na chwilę zwalnia.
+            Rysowanie pomaga mi zatrzymać to, co ulotne — i nadać temu własny kształt.
+          </p>
+          <a class="button" href="#ciekawostki">Zajrzyj do mojego szkicownika <span aria-hidden="true">↓</span></a>
+          <p class="hero__note"><span aria-hidden="true">✳</span> Najlepszy moment na szkic? Właśnie teraz.</p>
+        </div>
+
+        <figure class="painting">
+          <div class="painting__frame">
+            <svg class="painting__art" viewBox="0 0 640 780" role="img" aria-labelledby="art-title art-desc" xmlns="http://www.w3.org/2000/svg">
+              <title id="art-title">Pejzaż w romantycznym nastroju</title>
+              <desc id="art-desc">Samotna postać spogląda na zamglone, górskie szczyty o zmierzchu.</desc>
+              <defs>
+                <linearGradient id="sky" x1="0" y1="0" x2="0.8" y2="1">
+                  <stop offset="0" stop-color="#293b4a"/>
+                  <stop offset=".52" stop-color="#64747a"/>
+                  <stop offset="1" stop-color="#c1a58a"/>
+                </linearGradient>
+                <linearGradient id="mist" x1="0" y1="0" x2="1" y2=".2">
+                  <stop stop-color="#ded0b8" stop-opacity=".08"/>
+                  <stop offset=".55" stop-color="#f0ddbd" stop-opacity=".65"/>
+                  <stop offset="1" stop-color="#ded0b8" stop-opacity=".05"/>
+                </linearGradient>
+                <linearGradient id="cliff" x1="0" y1="0" x2="1" y2="1">
+                  <stop stop-color="#56625c"/>
+                  <stop offset="1" stop-color="#273b3c"/>
+                </linearGradient>
+                <filter id="grain">
+                  <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/>
+                  <feColorMatrix type="saturate" values="0"/>
+                  <feComponentTransfer>
+                    <feFuncA type="table" tableValues="0 .16"/>
+                  </feComponentTransfer>
+                  <feBlend in="SourceGraphic" mode="soft-light"/>
+                </filter>
+              </defs>
+              <g filter="url(#grain)">
+                <path fill="url(#sky)" d="M0 0h640v780H0z"/>
+                <circle cx="430" cy="204" r="52" fill="#e8c99a" opacity=".8"/>
+                <circle cx="430" cy="204" r="70" fill="#e8c99a" opacity=".12"/>
+                <path d="m-20 440 150-170 61 74 105-159 161 222 94-118 122 149v185H-20Z" fill="#43565d"/>
+                <path d="m235 344 61-159 52 73 32-32 78 132-69-41-42 32-53-49-33 47Z" fill="#d4c6ae" opacity=".9"/>
+                <path d="m-15 425 146-155 43 57-45-24-54 74 82-48 61 58-53-19-66 83 92-46 75 37-77-5-61 51H-15Z" fill="#89908a"/>
+                <path d="M0 410c124-23 208 38 335 13s187-16 305 1v96H0Z" fill="url(#mist)"/>
+                <path d="M0 474c111-36 209-19 304 11 120 37 222-15 336-3v298H0Z" fill="#66776e"/>
+                <path d="M0 534c89-42 196-19 270 18s184 28 370-16v244H0Z" fill="url(#cliff)"/>
+                <path d="M640 494c-80 54-127 90-164 165-24 47-38 87-48 121h212Z" fill="#273c3e"/>
+                <path d="M26 780c65-90 124-150 205-190 51-25 97-34 153-42-21 56-46 130-65 232Z" fill="#344846"/>
+                <path d="M84 780c55-55 100-89 149-112m25 112c35-66 75-114 119-150m-273 9 44-31m38 24 48-38m43 101 37-42" fill="none" stroke="#a9a28d" stroke-width="2" opacity=".48"/>
+                <path d="M313 520c-11-18-9-35 3-44 12-10 29-8 39 5 7 9 8 24 2 38l22 10 5 37-67-11 5-28Z" fill="#d2a27d"/>
+                <path d="m308 556 52 4 25 85-29 12-22-47-10 85-50-4 14-99Z" fill="#263544"/>
+                <path d="m297 685 29 1 4 65-42 3Zm49 2 26-9 24 63-40 12Z" fill="#182634"/>
+                <path d="m305 552 50 4 9 34-65-5Z" fill="#f1e4ce"/>
+                <path d="M292 777h119" stroke="#d7bb93" stroke-width="2" opacity=".75"/>
+              </g>
+            </svg>
+            <span class="painting__stamp">studium natury<br>i wyobraźni</span>
+          </div>
+          <figcaption><span>01 / 03</span> Chwila ciszy przed pierwszą kreską</figcaption>
+        </figure>
+
+        <div class="hero__vertical" aria-hidden="true">NOTATKI Z PRACOWNI&nbsp; · &nbsp;2026</div>
+      </section>
+
+      <section class="gallery section-wrap" id="galeria" aria-labelledby="gallery-title">
+        <div class="section-heading gallery__heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line"></span> obrazy, które uczą patrzeć</p>
+            <h2 id="gallery-title">Zbiór maestrów,<br><em>jedno spojrzenie.</em></h2>
+          </div>
+          <p class="gallery__lead">Kliknij w dzieło, aby poznać historię obrazu i zobaczyć go trochę bliżej.</p>
+        </div>
+
+        <div class="gallery__grid">
+          <button class="art-card art-card--tall" type="button" data-art="starry" aria-label="Zobacz szczegóły obrazu Gwiaździsta noc">
+            <span class="art-card__frame">
+              <span class="art-card__mat">
+                <img
+                  src="assets/starry-night.jpg"
+                  alt="Gwiaździsta noc Vincenta van Gogha"
+                >
+              </span>
+            </span>
+            <span class="art-card__caption">
+              <span><strong>Gwiaździsta noc</strong><small>Vincent van Gogh · 1889</small></span>
+              <span class="art-card__arrow" aria-hidden="true">↗</span>
+            </span>
+          </button>
+
+          <button class="art-card art-card--wide" type="button" data-art="lilies" aria-label="Zobacz szczegóły obrazu Nenufary">
+            <span class="art-card__frame">
+              <span class="art-card__mat">
+                <img
+                  src="assets/monet-water-lilies.jpg"
+                  alt="Nenufary Claude'a Moneta"
+                >
+              </span>
+            </span>
+            <span class="art-card__caption">
+              <span><strong>Nenufary</strong><small>Claude Monet · 1916</small></span>
+              <span class="art-card__arrow" aria-hidden="true">↗</span>
+            </span>
+          </button>
+
+          <button class="art-card art-card--tall" type="button" data-art="cypresses" aria-label="Zobacz szczegóły obrazu Cyprysy">
+            <span class="art-card__frame">
+              <span class="art-card__mat">
+                <img
+                  src="assets/cypresses.jpg"
+                  alt="Cyprysy Vincenta van Gogha"
+                >
+              </span>
+            </span>
+            <span class="art-card__caption">
+              <span><strong>Cyprysy</strong><small>Vincent van Gogh · 1889</small></span>
+              <span class="art-card__arrow" aria-hidden="true">↗</span>
+            </span>
+          </button>
+        </div>
+      </section>
+
+      <section class="facts section-wrap" id="ciekawostki" aria-labelledby="facts-title">
+        <div class="section-heading">
+          <p class="eyebrow"><span class="eyebrow__line"></span> kilka kresek wiedzy</p>
+          <h2 id="facts-title">Małe rzeczy,<br><em>duża inspiracja.</em></h2>
+        </div>
+        <div class="facts__grid">
+          <article class="fact-card">
+            <span class="fact-card__number">01</span>
+            <span class="fact-card__icon" aria-hidden="true">✳</span>
+            <h3>Rysunek sprzed wieków</h3>
+            <p>Węgiel i naturalne pigmenty zostawiły ślady w malowidłach naskalnych sprzed dziesiątek tysięcy lat.</p>
+          </article>
+          <article class="fact-card">
+            <span class="fact-card__number">02</span>
+            <span class="fact-card__icon fact-card__icon--leaf" aria-hidden="true">❧</span>
+            <h3>Cień z kilku kresek</h3>
+            <p>Gęste, równoległe lub krzyżujące się kreski pozwalają budować ciemniejsze partie rysunku.</p>
+          </article>
+          <article class="fact-card">
+            <span class="fact-card__number">03</span>
+            <span class="fact-card__icon fact-card__icon--star" aria-hidden="true">✧</span>
+            <h3>Perspektywa ma punkt</h3>
+            <p>W perspektywie jednopunktowej równoległe linie zdają się zbiegać na horyzoncie w jednym miejscu.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="why" id="dlaczego" aria-labelledby="why-title">
+        <div class="why__inner">
+          <p class="eyebrow eyebrow--light"><span class="eyebrow__line"></span> mój mały rytuał</p>
+          <h2 id="why-title">Dlaczego to <em>lubię?</em></h2>
+          <div class="why__content">
+            <span class="why__quote" aria-hidden="true">“</span>
+            <p>
+              Bo przy rysowaniu nie muszę się spieszyć. Mogę wyłączyć zgiełk,
+              pobyć z własnymi myślami i stworzyć coś, co jest tylko moje.
+              Każdy szkic przypomina mi, że warto patrzeć uważniej.
+            </p>
+            <span class="why__signature">— ja, z ołówkiem w dłoni</span>
+          </div>
+          <div class="why__ornament" aria-hidden="true">✳ &nbsp; ✳ &nbsp; ✳</div>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="art-dialog" id="art-dialog" aria-labelledby="dialog-title">
+      <button class="art-dialog__close" type="button" aria-label="Zamknij szczegóły">×</button>
+      <div class="art-dialog__image-wrap">
+        <img id="dialog-image" src="" alt="">
+      </div>
+      <div class="art-dialog__copy">
+        <p class="eyebrow"><span class="eyebrow__line"></span> <span id="dialog-artist"></span></p>
+        <h2 id="dialog-title"></h2>
+        <dl>
+          <div><dt>Powstał</dt><dd id="dialog-year"></dd></div>
+          <div><dt>Technika</dt><dd id="dialog-medium"></dd></div>
+          <div><dt>Gdzie można go oglądać</dt><dd id="dialog-location"></dd></div>
+        </dl>
+        <p id="dialog-description"></p>
+      </div>
+    </dialog>
+
+    <footer class="footer">
+      <span>zrobione spokojnie, kreska po kresce</span>
+      <span>© moje małe studio <span aria-hidden="true">·</span> 2026</span>
+    </footer>
+
+    <script>
+      const artDetails = {
+        starry: {
+          title: "Gwiaździsta noc",
+          artist: "Vincent van Gogh",
+          year: "1889",
+          medium: "olej na płótnie",
+          location: "Museum of Modern Art, Nowy Jork",
+          description: "Obraz powstał w Saint-Rémy-de-Provence i przedstawia nocny krajobraz widziany przez wyobraźnię malarza. Wirujące niebo, kontrastowy księżyc i spiczasta sylweta cyprysu tworzą jedną z najsłynniejszych kompozycji Van Gogha.",
+          image: "assets/starry-night.jpg"
+        },
+        lilies: {
+          title: "Nenufary",
+          artist: "Claude Monet",
+          year: "1916",
+          medium: "olej na płótnie",
+          location: "kolekcja muzealna",
+          description: "Monet przez lata tworzył obrazy stawu i nenufarów w swoim ogrodzie w Giverny. Znikający horyzont sprawia, że odbicie, powierzchnia wody i rośliny łączą się w jedną, pulsującą płaszczyznę.",
+          image: "assets/monet-water-lilies.jpg"
+        },
+        cypresses: {
+          title: "Cyprysy",
+          artist: "Vincent van Gogh",
+          year: "1889",
+          medium: "olej na płótnie",
+          location: "Metropolitan Museum of Art, Nowy Jork",
+          description: "Van Gogh fascynował się cyprysami i widział w nich płomienne, energiczne kształty natury. Faliste linie drzewa łączą się z ruchem górującego krajobrazu i tworzą rytmiczną kompozycję.",
+          image: "assets/cypresses.jpg"
+        }
+      };
+
+      const dialog = document.querySelector("#art-dialog");
+      const closeDialog = dialog.querySelector(".art-dialog__close");
+
+      document.querySelectorAll("[data-art]").forEach((card) => {
+        card.addEventListener("click", () => {
+          const details = artDetails[card.dataset.art];
+          document.querySelector("#dialog-title").textContent = details.title;
+          document.querySelector("#dialog-artist").textContent = details.artist;
+          document.querySelector("#dialog-year").textContent = details.year;
+          document.querySelector("#dialog-medium").textContent = details.medium;
+          document.querySelector("#dialog-location").textContent = details.location;
+          document.querySelector("#dialog-description").textContent = details.description;
+          const image = document.querySelector("#dialog-image");
+          image.src = details.image;
+          image.alt = `${details.title} — ${details.artist}`;
+          dialog.showModal();
+        });
+      });
+
+      closeDialog.addEventListener("click", () => dialog.close());
+      dialog.addEventListener("click", (event) => {
+        if (event.target === dialog) dialog.close();
+      });
+    </script>
+  </body>
+</html>
